@@ -1,1 +1,0 @@
-savann - die edle afrikanische Sphinx
